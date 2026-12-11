@@ -1,0 +1,21 @@
+﻿{
+    "status":  "synced",
+    "host":  "LAPTOP-R77M5D6M",
+    "repo":  "leanrea",
+    "branch":  "arena/7c8f4dad-leanrea",
+    "source_commit":  "fbb074da0aff6ff3ffb3ad6deb4655a3be3a7c79",
+    "synced_at_utc":  "2026-12-11T08:56:45Z",
+    "synced_at_local":  "2026-12-11 16:56:45",
+    "poll_interval_sec":  15,
+    "local_results_dir":  "E:\\0github\\results\\leanrea-7c8f4dad-leanrea",
+    "synced_files_count":  2,
+    "tasks_executed_count":  0,
+    "tasks_all_ok":  true,
+    "tasks_executed":  [
+
+                       ],
+    "copied_targets":  [
+
+                       ],
+    "mode":  "auto-poll-exec-and-sync-zero-window-v4.0"
+}
